@@ -1,0 +1,6 @@
+{
+  "name": "송화 부동산 AI 전문 컨설턴트",
+  "description": "경기도 남부 지역 공공 및 민간 주택 맞춤 추천 및 입지 평가 6대 요소 AI 분석 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
